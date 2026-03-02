@@ -1,0 +1,2 @@
+max session length: 2; mean session length: 1.0022727272727272
+number of anomalous sessions: 672; number of normal sessions: 1088; number of total sessions: 1760
